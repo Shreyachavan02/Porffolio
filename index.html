@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shreya Chavan | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+ <script src="https://kit.fontawesome.com/3c56ee86c1.js" crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+      color: #f3f4f6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #7f1d1d, #991b1b);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+      color: #fca5a5;
+    }
+
+    nav {
+      background-color: #1e1b1b;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fef2f2;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #f87171;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      color: #ef4444;
+    }
+
+    /* Photo Section */
+    .photo-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+
+    .photo-section img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #ef4444;
+      object-fit: cover;
+    }
+
+    #about {
+      background-color: #1f1f1f;
+      border-radius: 12px;
+      padding: 2rem;
+    }
+
+    #about p {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .project-card {
+      background: #111111;
+      border-left: 4px solid #ef4444;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      background: #262626;
+    }
+
+    .project-card h3 {
+      color: #facc15;
+      font-size: 1.4rem;
+    }
+
+    .project-card a {
+      color: #facc15;
+      text-decoration: none;
+    }
+
+    .project-card p {
+      margin: 0.5rem 0;
+      color: #e5e5e5;
+    }
+
+    .socials {
+      background: #111111;
+      padding: 2.5rem 1rem;
+      text-align: center;
+      color: #f3f4f6;
+      border-radius: 12px;
+    }
+
+    .social-icons {
+      margin-top: 1.5rem;
+    }
+
+    .social-icons a {
+      color: #ef4444;
+      margin: 0 15px;
+      font-size: 1.6rem;
+      transition: transform 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+      color: #f87171;
+    }
+
+    footer {
+      background-color: #0f0f0f;
+      color: #9ca3af;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media screen and (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      nav a {
+        margin: 0 10px;
+        font-size: 0.9rem;
+      }
+
+      .social-icons a {
+        margin: 0 10px;
+        font-size: 1.4rem;
+      }
+
+      .photo-section img {
+        width: 140px;
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shreya Chavan</h1>
+    <p>Frontend Developer | React & UI/UX Explorer</p>
+  </header>
+
+  <nav>
+    <a href="#about"><i class="fas fa-user"></i> About</a>
+    <a href="#projects"><i class="fas fa-code"></i> Projects</a>
+    <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <div class="photo-section">
+      <img src="my img.jpg" alt="Shreya Chavan Photo" />
+    </div>
+    <h2><i class="fas fa-user-circle"></i> About Me</h2>
+    <p>
+      I’m a Computer Science student passionate about building beautiful, functional web experiences. I enjoy turning ideas into elegant digital solutions using React, Tailwind CSS, and creative thinking.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2><i class="fas fa-laptop-code"></i> Projects</h2>
+
+    <div class="project-card">
+      <h3><a href="https://quotecraft.netlify.app" target="_blank"><i class="fas fa-quote-right"></i> QuoteCraft</a></h3>
+      <p><strong>Why:</strong> A creative way to spread motivation while learning JavaScript and DOM.</p>
+      <p><strong>How:</strong> Built with HTML, CSS, JavaScript; styled with vibrant color animations.</p>
+      <p><strong>What:</strong> Random quote generator with slick UI and smooth transitions.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="https://emojicrafter.netlify.app" target="_blank"><i class="fas fa-smile-beam"></i> Emoji Editor</a></h3>
+      <p><strong>Why:</strong> A fun and functional app to explore React hooks and component interactivity.</p>
+      <p><strong>How:</strong> Built with React and Tailwind CSS, includes emoji picker, sliders, and real-time updates.</p>
+      <p><strong>What:</strong> Playful UI for customizing emoji visuals with size and background colors.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="#" target="_blank"><i class="fas fa-film"></i> Netflix UI Clone</a></h3>
+      <p><strong>Why:</strong> Recreated Netflix layout to challenge and enhance frontend layout skills.</p>
+      <p><strong>How:</strong> Built using HTML, CSS Grid, and media queries for responsive layout.</p>
+      <p><strong>What:</strong> Clean, multi-page interface inspired by Netflix design.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="socials">
+    <h2><i class="fas fa-address-card"></i> Connect With Me</h2>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/your-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/your-username" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:youremail@example.com" title="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </section>
+
+  <footer>Shreya Chavan
+  </footer>
+
+</body>
+</html>
